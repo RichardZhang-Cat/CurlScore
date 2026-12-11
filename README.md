@@ -1,5 +1,7 @@
 # CurlScore
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.17065-b31b1b.svg)](https://arxiv.org/abs/2612.17065)
+
 Official implementation of **CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models** (AAAI 2027).
 
 CurlScore is a training-free out-of-distribution score for pretrained diffusion models. A true
